@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/itsqkhanh06/bong-ti-tach/releases/latest/download/Bong-Ti-Tach.apk",
-  "releaseUrl": "https://github.com/itsqkhanh06/bong-ti-tach/releases/latest",
-  "releaseNotes": "Bản 1.1 đã xử lý vùng an toàn trên Android 15 trở lên, nhãn tab tự co trên màn hình hẹp và giữ giao diện chính dọc để các nút luôn nằm trong khung."
+  "versionCode": 4,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/itsqkhanh06/bong-ti-tach/releases/download/v1.2-test/Bong-Ti-Tach.apk",
+  "releaseUrl": "https://github.com/itsqkhanh06/bong-ti-tach/releases/tag/v1.2-test",
+  "releaseNotes": "Bản thử để kiểm tra thông báo nâng cấp từ ứng dụng 1.1. Không thêm tính năng mới. Bạn có thể chọn “Để sau”; không cần cài APK để xem lời nhắc."
 }
