@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/itsqkhanh06/bong-ti-tach/releases/download/v1.2-test/Bong-Ti-Tach.apk",
-  "releaseUrl": "https://github.com/itsqkhanh06/bong-ti-tach/releases/tag/v1.2-test",
-  "releaseNotes": "Bản thử nghiệm để kiểm tra thông báo cập nhật. Bản này chỉ tăng số phiên bản, không có thay đổi tính năng. Bạn có thể chọn “Để sau” để tiếp tục dùng bản hiện tại."
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/itsqkhanh06/bong-ti-tach/releases/latest/download/Bong-Ti-Tach.apk",
+  "releaseUrl": "https://github.com/itsqkhanh06/bong-ti-tach/releases/latest",
+  "releaseNotes": "Bản phát hành đầu tiên cho mọi người tải. Có giao diện đại dương hoạt hình, ghi nhận lượng nước, nhật ký, mục tiêu ngày và nhắc uống nước định kỳ."
 }
