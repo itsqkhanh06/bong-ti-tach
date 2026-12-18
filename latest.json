@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
+  "versionCode": 3,
   "versionName": "1.1",
   "apkUrl": "https://github.com/itsqkhanh06/bong-ti-tach/releases/latest/download/Bong-Ti-Tach.apk",
   "releaseUrl": "https://github.com/itsqkhanh06/bong-ti-tach/releases/latest",
-  "releaseNotes": "Bản phát hành đầu tiên cho mọi người tải. Có giao diện đại dương hoạt hình, ghi nhận lượng nước, nhật ký, mục tiêu ngày và nhắc uống nước định kỳ."
+  "releaseNotes": "Bản 1.1 đã xử lý vùng an toàn trên Android 15 trở lên, nhãn tab tự co trên màn hình hẹp và giữ giao diện chính dọc để các nút luôn nằm trong khung."
 }
